@@ -5,7 +5,9 @@ Welcome to the clothestore wiki!
     This screen displays all the product catalogue showing the product image, product name and price.
     Click on an item to see more details of the product.
 
-    ![Catalogue Screen](https://user-images.githubusercontent.com/93699590/154713893-2a65a5ed-b02e-4ea1-b8e3-06a983be189d.jpg)<br/><br/>
+    
+![Catalogue Screen](https://user-images.githubusercontent.com/93699590/154717478-518a2be5-2e35-49f1-b9c1-bf8089d28f1d.jpg)
+
 
  ## 2. Product Detail 
        
@@ -21,7 +23,8 @@ Welcome to the clothestore wiki!
        The count on the badge gets updates on the flow.
 
 
-    ![Product Details Screen](https://user-images.githubusercontent.com/93699590/154715179-21a5ab68-4a53-45bf-8946-40bb0c817cdd.jpg)
+    
+![Product Details Screen](https://user-images.githubusercontent.com/93699590/154717516-d1676ba5-a680-4544-8b8e-e35cfe85e8b8.jpg)
 
 
  ## 2. Wishlist
@@ -32,7 +35,8 @@ Welcome to the clothestore wiki!
        The badge count on the basket menu will get updated.
 
    
-    ![Wish List Screen](https://user-images.githubusercontent.com/93699590/154716046-e76eba03-415d-44b4-83d1-a6b53af326de.jpg)
+    
+![Wish List Screen](https://user-images.githubusercontent.com/93699590/154717571-d8b3801e-f112-4e02-a466-966cb8503c89.jpg)
 
 
  ## 2. Basket
