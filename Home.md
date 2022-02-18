@@ -11,7 +11,7 @@ Welcome to the clothestore wiki!
 
  ## 2. Product Detail 
        
-    This screen shows a bottom dialog showing the details of product with image, name, category, actual price and the offer price.
+    This screen opens a bottom dialog that shows details of product with image, name, category, actual price and the offer price.
     On the bottom there are two buttons 
     
     2.1 Add to Wishlist 
@@ -30,7 +30,7 @@ Welcome to the clothestore wiki!
  ## 2. Wishlist
       
        This screen shows all the products you have added to your wishlist bag.<br/> 
-       If you wish to remove an item you can click on the close icon and it will delete the product upon user confirmation on a snackbar message.<br/>
+       If you wish to remove an item you can click on the close icon and it will delete the product on user confirmation on a snackbar message.<br/>
        You can also move a product from your wishlist to basket by clicking on the move to bag button.<br/>
        The badge count on the basket menu will get updated.
 
@@ -41,12 +41,12 @@ Welcome to the clothestore wiki!
 
  ## 2. Basket
       
-       This screen shows all the products you have added to your basket.<br/> 
-       If more than 1 item of the same type is in the Basket/Cart the ‘Qty’ will reflect<br/>
-       If you wish to remove an item you can swipe to delete.<br/>
-       Only remove one item qty at a time (if more than 1 of the same item is in the Basket/Cart)<br/>
-       The badge count on the basket menu will get updated for the total items present in the Basket/Cart.<br/>
-       The label at the bottom updates according to the value of items added to the basket.<br/>
+       This screen shows all the products you have added to your basket. <br/> 
+       If more than 1 item of the same type is in the Basket/Cart the ‘Qty’ will reflect. <br/>
+       If you wish to remove an item you can swipe to delete. <br/>
+       Only remove one item qty at a time (if more than 1 of the same item is in the Basket/Cart). <br/>
+       The badge count on the basket menu will get updated for the total items present in the Basket/Cart. <br/>
+       The label at the bottom updates according to the value of items added to the basket. <br/>
 
    ![Basket Screen](https://user-images.githubusercontent.com/93699590/154717115-2a1cbfa8-9520-4f0e-a1dc-b9408a120c21.jpg)
 
