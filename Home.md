@@ -44,9 +44,9 @@ Welcome to the clothestore wiki!
        This screen shows all the products you have added to your basket.
        If more than 1 item of the same type is in the Basket/Cart the ‘Qty’ will reflect.
        If you wish to remove an item you can swipe to delete.
-       Only remove one item qty at a time (if more than 1 of the same item is in the Basket/Cart).
+       It will only remove one item qty at a time (if more than 1 of the same item is in the Basket/Cart).
        The badge count on the basket menu will get updated for the total items present in the Basket/Cart.
-       The label at the bottom updates according to the value of items added to the basket.
+       Total Amount - The label at the bottom updates according to the value of items added to the basket
 
    ![Basket Screen](https://user-images.githubusercontent.com/93699590/154717115-2a1cbfa8-9520-4f0e-a1dc-b9408a120c21.jpg)
 
