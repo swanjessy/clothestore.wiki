@@ -19,7 +19,7 @@ Welcome to the clothestore wiki!
         It will not add again the same product if it is already present in your wishlist bag.
        
     2.1 Add to cart
-       Click on an item to see more details of the product. Once added you can see the badge count on the bottom navigation menu of basket item.
+        This buttons adds the product to your basket/cart. Once added you can see the badge count on the bottom navigation menu of basket item.
        The count on the badge gets updates on the flow.
 
 
@@ -27,7 +27,7 @@ Welcome to the clothestore wiki!
 ![Product Details Screen](https://user-images.githubusercontent.com/93699590/154717516-d1676ba5-a680-4544-8b8e-e35cfe85e8b8.jpg)
 
 
- ## 2. Wishlist
+ ## 3. Wishlist
       
        This screen shows all the products you have added to your wishlist bag.
        If you wish to remove an item you can click on the close icon and it will delete the product on user confirmation on a snackbar message.
@@ -39,7 +39,7 @@ Welcome to the clothestore wiki!
 ![Wish List Screen](https://user-images.githubusercontent.com/93699590/154717571-d8b3801e-f112-4e02-a466-966cb8503c89.jpg)
 
 
- ## 2. Basket
+ ## 4. Basket
       
        This screen shows all the products you have added to your basket.
        If more than 1 item of the same type is in the Basket/Cart the ‘Qty’ will reflect.
