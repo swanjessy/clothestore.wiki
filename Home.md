@@ -31,7 +31,7 @@ Welcome to the clothestore wiki!
       
        This screen shows all the products you have added to your wishlist bag.
        If you wish to remove an item you can click on the close icon and it will delete the product on user confirmation on a snackbar message.
-       You can also move a product from your wishlist to basket by clicking on the move to bag button.
+       You can also move a product from your wishlist to basket by clicking on the move to basket button.
        The badge count on the basket menu will get updated.
 
    
